@@ -1,0 +1,11 @@
+.DS_Store
+*~
+server/world*/
+logs/
+.metadata/
+.recommenders/
+crash-reports/
+bin/
+usercache.json
+**/altimeter/**/*.png
+*.jar
